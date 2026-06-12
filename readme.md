@@ -21,7 +21,7 @@ does some basic maths , like a normal calculator. nothing special (except its my
 
 ```bash
 python calcapp.py
-
+```
 
 ## Notes
 
